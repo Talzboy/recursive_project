@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decision Making & Recursion Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    fieldset { margin-bottom: 18px; padding: 16px; }
+    label { display: block; margin-top: 8px; }
+    button { margin-top: 12px; }
+    .output { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Decision Making & Recursion Demo</h1>
+  <fieldset>
+    <legend>Leap Year Checker</legend>
+    <label>Year: <input id="yearInput" type="number" value="2000" /></label>
+    <button id="checkLeapBtn">Check Leap Year</button>
+    <div id="leapOutput" class="output"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Ticket Pricing</legend>
+    <label>Age: <input id="ageInput" type="number" value="25" /></label>
+    <button id="ticketBtn">Get Price</button>
+    <div id="ticketOutput" class="output"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Weather Clothing Adviser</legend>
+    <label>Temperature (°C): <input id="tempInput" type="number" value="15" /></label>
+    <label><input id="rainCheckbox" type="checkbox" /> Raining</label>
+    <button id="weatherBtn">Get Advice</button>
+    <div id="weatherOutput" class="output"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Fibonacci Sequence (Recursive)</legend>
+    <label>n: <input id="fibInput" type="number" value="10" min="0" /></label>
+    <button id="fibBtn">Compute Fibonacci</button>
+    <div id="fibOutput" class="output"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Palindrome Checker (Recursive)</legend>
+    <label>Text: <input id="palindromeInput" type="text" value="A man, a plan, a canal: Panama" size="40" /></label>
+    <button id="palindromeBtn">Check Palindrome</button>
+    <div id="palindromeOutput" class="output"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Power Function (Recursive)</legend>
+    <label>Base: <input id="baseInput" type="number" value="2" /></label>
+    <label>Exponent: <input id="expInput" type="number" value="10" /></label>
+    <button id="powerBtn">Compute Power</button>
+    <div id="powerOutput" class="output"></div>
+  </fieldset>
+
+  <script src="script.js"></script>
+</body>
+</html>
